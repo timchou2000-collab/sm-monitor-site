@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-30 22:31",
- "date": "2026-11-30",
- "checkIn": "2026-12-07",
+ "generated": "2026-12-01 22:33",
+ "date": "2026-12-01",
+ "checkIn": "2026-12-08",
  "scanned": 12,
  "withBadge": 12,
  "hit": 11,
@@ -11,52 +11,52 @@
    "label": "丰森酒店",
    "self": true,
    "agodaName": "丰森",
-   "n": 27,
+   "n": 13,
    "found": true
   },
   {
    "label": "長榮桂冠酒店-台中",
    "self": false,
    "agodaName": "長榮桂冠",
-   "n": 46,
+   "n": 64,
    "found": true
   },
   {
    "label": "台中鳳凰酒店",
    "self": false,
    "agodaName": "鳳凰",
-   "n": 42,
+   "n": 36,
    "found": true
   },
   {
    "label": "新通豪大飯店",
    "self": false,
    "agodaName": "通豪",
-   "n": 43,
+   "n": 50,
    "found": true
   },
   {
    "label": "烏日璞旅",
    "self": false,
    "agodaName": "璞旅",
-   "n": 37,
+   "n": 49,
    "found": true
   },
   {
    "label": "春樹＋暮雲",
    "self": false,
    "agodaName": "春樹＋暮雲",
-   "n": 43,
+   "n": 48,
    "found": true,
    "merged": true,
    "parts": [
     {
      "name": "春樹",
-     "n": 14
+     "n": 21
     },
     {
      "name": "暮雲",
-     "n": 29
+     "n": 27
     }
    ],
    "partsFound": 2
@@ -65,21 +65,21 @@
    "label": "探索私旅",
    "self": false,
    "agodaName": "探索私旅",
-   "n": 50,
+   "n": 55,
    "found": true
   },
   {
    "label": "塔木德台灣大道館",
    "self": false,
    "agodaName": "台灣大道",
-   "n": 25,
+   "n": 24,
    "found": true
   },
   {
    "label": "雲端商務旅館",
    "self": false,
    "agodaName": "雲端商務",
-   "n": 9,
+   "n": 28,
    "found": true
   },
   {
@@ -93,13 +93,13 @@
    "label": "悅樂旅店台中文心",
    "self": false,
    "agodaName": "悅樂旅店台中文心",
-   "n": 9,
+   "n": 16,
    "found": true
   }
  ],
  "note": "Agoda 搜尋卡片的行銷熱度字樣，定義未公開，僅供相對比較，不等於實際進單數。",
  "history": {
-  "updated": "2026-11-30 22:31",
+  "updated": "2026-12-01 22:33",
   "baseLabel": "22:30",
   "targets": [
    "丰森酒店",
@@ -2398,6 +2398,40 @@
     "counted": 11,
     "market": 372,
     "avg": 33.8,
+    "offBaseline": false
+   },
+   {
+    "date": "2026-12-01",
+    "generated": "2026-12-01 22:33",
+    "values": {
+     "丰森酒店": 13,
+     "長榮桂冠酒店-台中": 64,
+     "台中鳳凰酒店": 36,
+     "新通豪大飯店": 50,
+     "烏日璞旅": 49,
+     "春樹＋暮雲": 48,
+     "探索私旅": 55,
+     "塔木德台灣大道館": 24,
+     "雲端商務旅館": 28,
+     "享得道HOTEL": 41,
+     "悅樂旅店台中文心": 16
+    },
+    "found": {
+     "丰森酒店": true,
+     "長榮桂冠酒店-台中": true,
+     "台中鳳凰酒店": true,
+     "新通豪大飯店": true,
+     "烏日璞旅": true,
+     "春樹＋暮雲": true,
+     "探索私旅": true,
+     "塔木德台灣大道館": true,
+     "雲端商務旅館": true,
+     "享得道HOTEL": true,
+     "悅樂旅店台中文心": true
+    },
+    "counted": 11,
+    "market": 424,
+    "avg": 38.5,
     "offBaseline": false
    }
   ]
