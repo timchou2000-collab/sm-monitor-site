@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05 22:31",
- "date": "2026-12-05",
- "checkIn": "2026-12-12",
+ "generated": "2026-12-06 17:15",
+ "date": "2026-12-06",
+ "checkIn": "2026-12-13",
  "scanned": 12,
  "withBadge": 12,
  "hit": 11,
@@ -11,52 +11,52 @@
    "label": "丰森酒店",
    "self": true,
    "agodaName": "丰森",
-   "n": 38,
+   "n": 23,
    "found": true
   },
   {
    "label": "長榮桂冠酒店-台中",
    "self": false,
    "agodaName": "長榮桂冠",
-   "n": 43,
+   "n": 39,
    "found": true
   },
   {
    "label": "台中鳳凰酒店",
    "self": false,
    "agodaName": "鳳凰",
-   "n": 32,
+   "n": 24,
    "found": true
   },
   {
    "label": "新通豪大飯店",
    "self": false,
    "agodaName": "通豪",
-   "n": 41,
+   "n": 31,
    "found": true
   },
   {
    "label": "烏日璞旅",
    "self": false,
    "agodaName": "璞旅",
-   "n": 20,
+   "n": 23,
    "found": true
   },
   {
    "label": "春樹＋暮雲",
    "self": false,
    "agodaName": "春樹＋暮雲",
-   "n": 42,
+   "n": 44,
    "found": true,
    "merged": true,
    "parts": [
     {
      "name": "春樹",
-     "n": 22
+     "n": 25
     },
     {
      "name": "暮雲",
-     "n": 20
+     "n": 19
     }
    ],
    "partsFound": 2
@@ -72,28 +72,28 @@
    "label": "塔木德台灣大道館",
    "self": false,
    "agodaName": "台灣大道",
-   "n": 36,
+   "n": 21,
    "found": true
   },
   {
    "label": "雲端商務旅館",
    "self": false,
    "agodaName": "雲端商務",
-   "n": 19,
+   "n": 16,
    "found": true
   },
   {
    "label": "享得道HOTEL",
    "self": false,
    "agodaName": "享得道",
-   "n": 23,
+   "n": 20,
    "found": true
   },
   {
    "label": "悅樂旅店台中文心",
    "self": false,
    "agodaName": "悅樂旅店台中文心",
-   "n": 5,
+   "n": 8,
    "found": true
   }
  ],
