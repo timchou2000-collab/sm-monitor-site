@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20 08:30",
+ "generated": "2026-12-21 08:30",
  "city": "台北",
  "source": "Trip eBooking 市場熱度（需求預測，以西門雲町旅店帳號查）",
  "threshold": [
-  4.57,
-  5.15,
-  5.74,
-  6.32,
-  6.91,
+  4.66,
+  5.28,
+  5.91,
+  6.54,
+  7.17,
   10.35
  ],
  "levels": [
@@ -20,730 +20,723 @@
  ],
  "rows": [
   {
-   "date": "2026-12-20",
-   "weekday": "日",
-   "pop": 6.51,
-   "level": 4,
-   "levelName": "高"
-  },
-  {
    "date": "2026-12-21",
    "weekday": "一",
-   "pop": 6.11,
+   "pop": 6.29,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2026-12-22",
    "weekday": "二",
-   "pop": 6.03,
+   "pop": 6.27,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2026-12-23",
    "weekday": "三",
-   "pop": 6.37,
-   "level": 4,
-   "levelName": "高"
+   "pop": 6.43,
+   "level": 3,
+   "levelName": "高於平均"
   },
   {
    "date": "2026-12-24",
    "weekday": "四",
-   "pop": 7.22,
+   "pop": 7.39,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2026-12-25",
    "weekday": "五",
-   "pop": 8.29,
+   "pop": 8.79,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2026-12-26",
    "weekday": "六",
-   "pop": 8.13,
+   "pop": 8.23,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2026-12-27",
    "weekday": "日",
-   "pop": 7.03,
-   "level": 5,
-   "levelName": "非常高"
+   "pop": 7.12,
+   "level": 4,
+   "levelName": "高"
   },
   {
    "date": "2026-12-28",
    "weekday": "一",
-   "pop": 6.6,
+   "pop": 6.75,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2026-12-29",
    "weekday": "二",
-   "pop": 6.71,
+   "pop": 7.04,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2026-12-30",
    "weekday": "三",
-   "pop": 7.21,
+   "pop": 7.33,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2026-12-31",
    "weekday": "四",
-   "pop": 8.41,
+   "pop": 8.42,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-01-01",
    "weekday": "五",
-   "pop": 8.57,
+   "pop": 8.77,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-01-02",
    "weekday": "六",
-   "pop": 7.21,
+   "pop": 7.39,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-01-03",
    "weekday": "日",
-   "pop": 5.88,
+   "pop": 5.98,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-01-04",
    "weekday": "一",
-   "pop": 5.38,
+   "pop": 5.48,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-05",
    "weekday": "二",
-   "pop": 5.36,
+   "pop": 5.44,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-06",
    "weekday": "三",
-   "pop": 5.38,
+   "pop": 5.5,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-07",
    "weekday": "四",
-   "pop": 5.86,
-   "level": 3,
-   "levelName": "高於平均"
+   "pop": 5.88,
+   "level": 2,
+   "levelName": "低於平均"
   },
   {
    "date": "2027-01-08",
    "weekday": "五",
-   "pop": 6.62,
+   "pop": 7.07,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-01-09",
    "weekday": "六",
-   "pop": 7.76,
+   "pop": 8.81,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-01-10",
    "weekday": "日",
-   "pop": 6.7,
+   "pop": 7.02,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-01-11",
    "weekday": "一",
-   "pop": 5.54,
+   "pop": 5.62,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-12",
    "weekday": "二",
-   "pop": 5.43,
+   "pop": 5.38,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-13",
    "weekday": "三",
-   "pop": 5.49,
+   "pop": 5.51,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-14",
    "weekday": "四",
-   "pop": 5.65,
+   "pop": 5.81,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-15",
    "weekday": "五",
-   "pop": 5.97,
+   "pop": 6.03,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-01-16",
    "weekday": "六",
-   "pop": 6.38,
-   "level": 4,
-   "levelName": "高"
+   "pop": 6.46,
+   "level": 3,
+   "levelName": "高於平均"
   },
   {
    "date": "2027-01-17",
    "weekday": "日",
-   "pop": 5.77,
+   "pop": 5.97,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-01-18",
    "weekday": "一",
-   "pop": 5.04,
+   "pop": 5.03,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-01-19",
    "weekday": "二",
-   "pop": 4.68,
+   "pop": 4.73,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-01-20",
    "weekday": "三",
-   "pop": 5.05,
+   "pop": 5.13,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-01-21",
    "weekday": "四",
-   "pop": 5.45,
+   "pop": 5.59,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-22",
    "weekday": "五",
-   "pop": 6.28,
-   "level": 3,
-   "levelName": "高於平均"
+   "pop": 6.59,
+   "level": 4,
+   "levelName": "高"
   },
   {
    "date": "2027-01-23",
    "weekday": "六",
-   "pop": 7.62,
-   "level": 5,
-   "levelName": "非常高"
+   "pop": 7.09,
+   "level": 4,
+   "levelName": "高"
   },
   {
    "date": "2027-01-24",
    "weekday": "日",
-   "pop": 6.17,
+   "pop": 6.46,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-01-25",
    "weekday": "一",
-   "pop": 5.41,
+   "pop": 5.56,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-26",
    "weekday": "二",
-   "pop": 5.14,
+   "pop": 5.25,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-01-27",
    "weekday": "三",
-   "pop": 5.09,
+   "pop": 5.17,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-01-28",
    "weekday": "四",
-   "pop": 5.22,
+   "pop": 5.32,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-01-29",
    "weekday": "五",
-   "pop": 5.94,
+   "pop": 6.16,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-01-30",
    "weekday": "六",
-   "pop": 6.86,
-   "level": 4,
-   "levelName": "高"
+   "pop": 6.46,
+   "level": 3,
+   "levelName": "高於平均"
   },
   {
    "date": "2027-01-31",
    "weekday": "日",
-   "pop": 5.65,
+   "pop": 5.82,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-02-01",
    "weekday": "一",
-   "pop": 4.13,
+   "pop": 4.48,
    "level": 0,
    "levelName": "非常低"
   },
   {
    "date": "2027-02-02",
    "weekday": "二",
-   "pop": 3.13,
+   "pop": 3.35,
    "level": 0,
    "levelName": "非常低"
   },
   {
    "date": "2027-02-03",
    "weekday": "三",
-   "pop": 3.72,
+   "pop": 3.98,
    "level": 0,
    "levelName": "非常低"
   },
   {
    "date": "2027-02-04",
    "weekday": "四",
-   "pop": 5.46,
+   "pop": 5.6,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-02-05",
    "weekday": "五",
-   "pop": 6.81,
-   "level": 4,
-   "levelName": "高"
+   "pop": 7.21,
+   "level": 5,
+   "levelName": "非常高"
   },
   {
    "date": "2027-02-06",
    "weekday": "六",
-   "pop": 8.21,
+   "pop": 8.97,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-02-07",
    "weekday": "日",
-   "pop": 6.95,
+   "pop": 7.26,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-02-08",
    "weekday": "一",
-   "pop": 6.52,
+   "pop": 6.74,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-02-09",
    "weekday": "二",
-   "pop": 6.24,
+   "pop": 6.42,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-02-10",
    "weekday": "三",
-   "pop": 6.12,
+   "pop": 6.28,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-02-11",
    "weekday": "四",
-   "pop": 6.07,
+   "pop": 6.23,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-02-12",
    "weekday": "五",
-   "pop": 6.24,
+   "pop": 6.51,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-02-13",
    "weekday": "六",
-   "pop": 6.34,
-   "level": 4,
-   "levelName": "高"
+   "pop": 6.15,
+   "level": 3,
+   "levelName": "高於平均"
   },
   {
    "date": "2027-02-14",
    "weekday": "日",
-   "pop": 5.14,
+   "pop": 5.22,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-02-15",
    "weekday": "一",
-   "pop": 4.64,
+   "pop": 5.01,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-02-16",
    "weekday": "二",
-   "pop": 5.07,
+   "pop": 5.15,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-02-17",
    "weekday": "三",
-   "pop": 5.37,
+   "pop": 5.49,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-02-18",
    "weekday": "四",
-   "pop": 5.94,
+   "pop": 6.16,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-02-19",
    "weekday": "五",
-   "pop": 6.82,
-   "level": 4,
-   "levelName": "高"
+   "pop": 7.2,
+   "level": 5,
+   "levelName": "非常高"
   },
   {
    "date": "2027-02-20",
    "weekday": "六",
-   "pop": 7.0,
+   "pop": 7.33,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-02-21",
    "weekday": "日",
-   "pop": 5.7,
+   "pop": 5.83,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-02-22",
    "weekday": "一",
-   "pop": 5.45,
+   "pop": 5.54,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-02-23",
    "weekday": "二",
-   "pop": 5.48,
+   "pop": 5.6,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-02-24",
    "weekday": "三",
-   "pop": 5.55,
+   "pop": 5.7,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-02-25",
    "weekday": "四",
-   "pop": 5.76,
+   "pop": 5.94,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-02-26",
    "weekday": "五",
-   "pop": 6.38,
+   "pop": 6.67,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-02-27",
    "weekday": "六",
-   "pop": 7.37,
+   "pop": 7.51,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-02-28",
    "weekday": "日",
-   "pop": 5.95,
+   "pop": 6.12,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-01",
    "weekday": "一",
-   "pop": 5.48,
+   "pop": 5.61,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-03-02",
    "weekday": "二",
-   "pop": 5.25,
+   "pop": 5.36,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-03-03",
    "weekday": "三",
-   "pop": 5.43,
+   "pop": 5.57,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-03-04",
    "weekday": "四",
-   "pop": 5.89,
+   "pop": 6.1,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-05",
    "weekday": "五",
-   "pop": 6.92,
+   "pop": 7.31,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-06",
    "weekday": "六",
-   "pop": 8.79,
+   "pop": 9.58,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-07",
    "weekday": "日",
-   "pop": 6.59,
+   "pop": 6.85,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-08",
    "weekday": "一",
-   "pop": 6.3,
+   "pop": 6.51,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-09",
    "weekday": "二",
-   "pop": 6.36,
+   "pop": 6.59,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-10",
    "weekday": "三",
-   "pop": 6.5,
+   "pop": 6.75,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-11",
    "weekday": "四",
-   "pop": 6.91,
+   "pop": 7.23,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-12",
    "weekday": "五",
-   "pop": 7.49,
+   "pop": 8.07,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-13",
    "weekday": "六",
-   "pop": 8.36,
+   "pop": 8.91,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-14",
    "weekday": "日",
-   "pop": 6.75,
+   "pop": 7.09,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-15",
    "weekday": "一",
-   "pop": 5.94,
+   "pop": 6.13,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-16",
    "weekday": "二",
-   "pop": 5.75,
-   "level": 3,
-   "levelName": "高於平均"
+   "pop": 5.91,
+   "level": 2,
+   "levelName": "低於平均"
   },
   {
    "date": "2027-03-17",
    "weekday": "三",
-   "pop": 5.77,
+   "pop": 5.94,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-18",
    "weekday": "四",
-   "pop": 5.95,
+   "pop": 6.17,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-19",
    "weekday": "五",
-   "pop": 6.73,
+   "pop": 7.11,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-20",
    "weekday": "六",
-   "pop": 8.92,
+   "pop": 9.65,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-21",
    "weekday": "日",
-   "pop": 7.19,
+   "pop": 7.49,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-22",
    "weekday": "一",
-   "pop": 6.35,
+   "pop": 6.61,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-23",
    "weekday": "二",
-   "pop": 6.2,
+   "pop": 6.42,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-24",
    "weekday": "三",
-   "pop": 6.55,
+   "pop": 6.83,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-25",
    "weekday": "四",
-   "pop": 7.18,
+   "pop": 7.47,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-26",
    "weekday": "五",
-   "pop": 8.14,
+   "pop": 8.91,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-27",
    "weekday": "六",
-   "pop": 9.0,
+   "pop": 9.85,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-28",
    "weekday": "日",
-   "pop": 7.13,
+   "pop": 7.48,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-03-29",
    "weekday": "一",
-   "pop": 6.55,
+   "pop": 6.87,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-03-30",
    "weekday": "二",
-   "pop": 6.25,
+   "pop": 6.51,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-03-31",
    "weekday": "三",
-   "pop": 5.89,
+   "pop": 6.08,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-04-01",
    "weekday": "四",
-   "pop": 6.1,
+   "pop": 6.33,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-04-02",
    "weekday": "五",
-   "pop": 6.94,
+   "pop": 7.28,
    "level": 5,
    "levelName": "非常高"
   },
@@ -757,107 +750,114 @@
   {
    "date": "2027-04-04",
    "weekday": "日",
-   "pop": 7.31,
+   "pop": 7.74,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-04-05",
    "weekday": "一",
-   "pop": 5.53,
+   "pop": 5.66,
    "level": 2,
    "levelName": "低於平均"
   },
   {
    "date": "2027-04-06",
    "weekday": "二",
-   "pop": 5.14,
+   "pop": 5.21,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-04-07",
    "weekday": "三",
-   "pop": 5.0,
+   "pop": 5.04,
    "level": 1,
    "levelName": "低"
   },
   {
    "date": "2027-04-08",
    "weekday": "四",
-   "pop": 5.17,
-   "level": 2,
-   "levelName": "低於平均"
+   "pop": 5.24,
+   "level": 1,
+   "levelName": "低"
   },
   {
    "date": "2027-04-09",
    "weekday": "五",
-   "pop": 5.87,
+   "pop": 6.03,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-04-10",
    "weekday": "六",
-   "pop": 7.25,
+   "pop": 7.26,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-04-11",
    "weekday": "日",
-   "pop": 6.37,
+   "pop": 6.65,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-04-12",
    "weekday": "一",
-   "pop": 6.14,
+   "pop": 6.39,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-04-13",
    "weekday": "二",
-   "pop": 6.24,
+   "pop": 6.49,
    "level": 3,
    "levelName": "高於平均"
   },
   {
    "date": "2027-04-14",
    "weekday": "三",
-   "pop": 6.34,
+   "pop": 6.6,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-04-15",
    "weekday": "四",
-   "pop": 6.52,
+   "pop": 6.81,
    "level": 4,
    "levelName": "高"
   },
   {
    "date": "2027-04-16",
    "weekday": "五",
-   "pop": 7.39,
+   "pop": 7.97,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-04-17",
    "weekday": "六",
-   "pop": 8.25,
+   "pop": 9.0,
    "level": 5,
    "levelName": "非常高"
   },
   {
    "date": "2027-04-18",
    "weekday": "日",
-   "pop": 6.48,
+   "pop": 6.72,
    "level": 4,
    "levelName": "高"
+  },
+  {
+   "date": "2027-04-19",
+   "weekday": "一",
+   "pop": 6.0,
+   "level": 3,
+   "levelName": "高於平均"
   }
  ]
 }
