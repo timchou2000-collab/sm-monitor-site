@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-lang="zh">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -48,238 +48,266 @@ tr:first-child td{border-top:0}
 td small{display:block;color:var(--mute);font-size:12px}
 td.r{text-align:right;white-space:nowrap;font-weight:800;color:var(--navy);font-family:Arial,sans-serif}
 footer{max-width:720px;margin:0 auto;padding:10px 16px 40px;color:var(--mute);font-size:12.5px}
+.zh,.en{display:contents}
+html[data-lang="zh"] .en,html[data-lang="en"] .zh{display:none}
+.en{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+header{position:relative}
+.lang{position:absolute;top:14px;right:14px;display:flex;border:1px solid #6f89a6;border-radius:999px;overflow:hidden}
+.lang button{appearance:none;border:0;background:transparent;color:#dfe7f0;font:inherit;font-size:13px;font-weight:700;padding:6px 12px;cursor:pointer}
+html[data-lang="zh"] .lang button[data-set="zh"],html[data-lang="en"] .lang button[data-set="en"]{background:#fff;color:var(--navy)}
+html[data-lang="en"] header h1{padding-right:0;font-size:23px}
+header .k{padding-right:150px}
+html[data-lang="en"] .t em{display:block;margin-left:0}
 </style>
+<script>
+(function(){
+  var T={zh:"丰森飯店 周邊散步指南 | Fosen Hotel Neighborhood Guide",en:"Fosen Hotel Neighborhood Guide | 丰森飯店 周邊散步指南"};
+  function pick(){
+    var q=(location.search.match(/[?&]lang=(zh|en)/)||[])[1]; if(q) return q;
+    try{var s=localStorage.getItem("fosen-guide-lang"); if(s==="zh"||s==="en") return s;}catch(e){}
+    var l=(navigator.languages&&navigator.languages[0])||navigator.language||"zh";
+    return /^zh/i.test(l)?"zh":"en";
+  }
+  function apply(l){var h=document.documentElement; h.setAttribute("data-lang",l); h.lang=l==="zh"?"zh-Hant":"en"; document.title=T[l];}
+  apply(pick());
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest("[data-set]"); if(!b) return;
+    var l=b.getAttribute("data-set"); try{localStorage.setItem("fosen-guide-lang",l);}catch(x){} apply(l);
+  });
+})();
+</script>
 </head>
 <body>
 <header>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-set="zh">中文</button><button type="button" data-set="en">English</button></div>
   <div class="k">FOSEN HOTEL · NEIGHBORHOOD GUIDE</div>
-  <h1>丰森飯店 周邊散步指南</h1>
-  <p>夜市、美食、市場都在步行 10 分鐘內｜Night markets &amp; food within a 10-min walk</p>
+  <h1><span class="zh">丰森飯店 周邊散步指南</span><span class="en" lang="en">Around Fosen Hotel: a walking guide</span></h1>
+  <p><span class="zh">夜市、美食、市場都在步行 10 分鐘內｜Night markets &amp; food within a 10-min walk</span><span class="en" lang="en">Night markets, good food and a morning market, all within a 10-minute walk</span></p>
 </header>
 <nav>
-  <a href="#map">地圖 Map</a><a href="#plans">一晚怎麼玩</a><a href="#market">夜市</a><a href="#sights">景點</a><a href="#food">美食</a><a href="#shop">購物便利</a><a href="#fun">娛樂</a><a href="#park">停車</a><a href="#bus">交通</a>
+  <a href="#map"><span class="zh">地圖 Map</span><span class="en" lang="en">Map</span></a><a href="#plans"><span class="zh">一晚怎麼玩</span><span class="en" lang="en">Evening plans</span></a><a href="#market"><span class="zh">夜市</span><span class="en" lang="en">Night markets</span></a><a href="#sights"><span class="zh">景點</span><span class="en" lang="en">Sights</span></a><a href="#food"><span class="zh">美食</span><span class="en" lang="en">Food</span></a><a href="#shop"><span class="zh">購物便利</span><span class="en" lang="en">Shopping</span></a><a href="#fun"><span class="zh">娛樂</span><span class="en" lang="en">Fun</span></a><a href="#park"><span class="zh">停車</span><span class="en" lang="en">Parking</span></a><a href="#bus"><span class="zh">交通</span><span class="en" lang="en">Transport</span></a>
 </nav>
 <main>
 
 <a class="map" id="map" href="map.jpg"><img src="map.jpg" alt="丰森飯店周邊步行地圖" loading="eager"></a>
-<div class="hint">點地圖可放大｜Tap to zoom</div>
+<div class="hint"><span class="zh">點地圖可放大｜Tap to zoom</span><span class="en" lang="en">Tap the map to zoom. Map labels are in Chinese; the numbers match the food list below.</span></div>
 
-<h2 id="plans">一晚怎麼玩 <small>Our picks for one night</small></h2>
-<p class="lead">櫃台同仁私房路線，照著走不會錯。</p>
+<h2 id="plans"><span class="zh">一晚怎麼玩 <small>Our picks for one night</small></span><span class="en" lang="en">How to spend an evening</span></h2>
+<p class="lead"><span class="zh">櫃台同仁私房路線，照著走不會錯。</span><span class="en" lang="en">Routes our front-desk team actually use. Pick one and you can&rsquo;t go wrong.</span></p>
 <div class="plan">
-  <h3>🍜 吃貨路線｜Foodie night</h3>
+  <h3><span class="zh">🍜 吃貨路線｜Foodie night</span><span class="en" lang="en">🍜 Foodie night</span></h3>
   <ol>
-    <li>傍晚 16:00 開門就去 <b>阿源麻油雞</b>（晚了要排隊）</li>
-    <li>步行 10 分鐘到 <b>一中街夜市</b>，邊走邊吃、逛服飾小店</li>
-    <li>回程經過 <b>中友百貨</b>，21:30 前還能逛</li>
+    <li><span class="zh">傍晚 16:00 開門就去 <b>阿源麻油雞</b>（晚了要排隊）</span><span class="en" lang="en">Be at <b>A-Yuan Sesame Oil Chicken</b> (阿源麻油雞) when it opens at 16:00 &mdash; the queue builds fast</span></li>
+    <li><span class="zh">步行 10 分鐘到 <b>一中街夜市</b>，邊走邊吃、逛服飾小店</span><span class="en" lang="en">Walk 10 minutes to <b>Yizhong Street Night Market</b> (一中街夜市) for street snacks and small clothing shops</span></li>
+    <li><span class="zh">回程經過 <b>中友百貨</b>，21:30 前還能逛</span><span class="en" lang="en">On the way back you pass <b>Chungyo Department Store</b> (中友百貨), open until 21:30</span></li>
   </ol>
-  <p>阿源麻油雞週一公休，週一改吃 豐聿町 或 佐原拉麵。</p>
+  <p><span class="zh">阿源麻油雞週一公休，週一改吃 豐聿町 或 佐原拉麵。</span><span class="en" lang="en">A-Yuan is closed on Mondays. Try Fengyuting Izakaya (豐聿町) or Sawara Ramen (佐原拉麵) instead.</span></p>
 </div>
 <div class="plan b">
-  <h3>🌙 宵夜路線｜Late-night</h3>
+  <h3><span class="zh">🌙 宵夜路線｜Late-night</span><span class="en" lang="en">🌙 Late-night</span></h3>
   <ol>
-    <li>晚餐吃 <b>屋馬燒肉</b>（建議先訂位）</li>
-    <li>22:00 以後散步到 <b>中華路夜市</b>，攤位營業到凌晨</li>
-    <li>回飯店前到隔壁 <b>OK mart</b> 補飲料</li>
+    <li><span class="zh">晚餐吃 <b>屋馬燒肉</b>（建議先訂位）</span><span class="en" lang="en">Dinner at <b>Umai Yakiniku</b> (屋馬燒肉) &mdash; book ahead if you can</span></li>
+    <li><span class="zh">22:00 以後散步到 <b>中華路夜市</b>，攤位營業到凌晨</span><span class="en" lang="en">After 22:00, stroll to <b>Zhonghua Road Night Market</b> (中華路夜市); the stalls stay open into the small hours</span></li>
+    <li><span class="zh">回飯店前到隔壁 <b>OK mart</b> 補飲料</span><span class="en" lang="en">Pick up drinks at the <b>OK mart</b> next door before heading up</span></li>
   </ol>
-  <p>中華路夜市是在地人的老夜市，多數攤位只收現金。</p>
+  <p><span class="zh">中華路夜市是在地人的老夜市，多數攤位只收現金。</span><span class="en" lang="en">Zhonghua Road is an old-school night market where locals eat. Most stalls are cash only.</span></p>
 </div>
 <div class="plan c">
-  <h3>☀️ 早起路線｜Early bird</h3>
+  <h3><span class="zh">☀️ 早起路線｜Early bird</span><span class="en" lang="en">☀️ Early bird</span></h3>
   <ol>
-    <li>走 2 分鐘到 <b>東興市場</b>，吃一份傳統早餐</li>
-    <li>逛市場攤位，買水果帶走</li>
-    <li>有時間再散步到 <b>台中公園・湖心亭</b>（步行約 20 分鐘）</li>
+    <li><span class="zh">走 2 分鐘到 <b>東興市場</b>，吃一份傳統早餐</span><span class="en" lang="en">Walk 2 minutes to <b>Dongxing Market</b> (東興市場) for a traditional Taiwanese breakfast</span></li>
+    <li><span class="zh">逛市場攤位，買水果帶走</span><span class="en" lang="en">Wander the stalls and pick up some fruit to go</span></li>
+    <li><span class="zh">有時間再散步到 <b>台中公園・湖心亭</b>（步行約 20 分鐘）</span><span class="en" lang="en">If you have time, walk on to <b>Taichung Park and its lake pavilion</b> (台中公園・湖心亭), about 20 minutes on foot</span></li>
   </ol>
-  <p>東興市場週一公休，約中午收攤，越早去越熱鬧。</p>
+  <p><span class="zh">東興市場週一公休，約中午收攤，越早去越熱鬧。</span><span class="en" lang="en">Dongxing Market is closed on Mondays and winds down around noon. The earlier you go, the livelier it is.</span></p>
 </div>
 
 <div class="plan">
-  <h3>🏛️ 舊城半日遊｜Old town half-day</h3>
+  <h3><span class="zh">🏛️ 舊城半日遊｜Old town half-day</span><span class="en" lang="en">🏛️ Old-town half day</span></h3>
   <ol>
-    <li>早上散步到 <b>第二市場</b> 吃早午餐（週一公休）</li>
-    <li>走到 <b>台中火車站</b>，看紅磚舊站</li>
-    <li>對面 <b>宮原眼科</b> 買伴手禮、吃冰淇淋</li>
-    <li>回程在台中火車站搭同號公車（32・51・81）回光大里站</li>
+    <li><span class="zh">早上散步到 <b>第二市場</b> 吃早午餐（週一公休）</span><span class="en" lang="en">Walk to <b>Second Market</b> (第二市場) for brunch (closed Mondays)</span></li>
+    <li><span class="zh">走到 <b>台中火車站</b>，看紅磚舊站</span><span class="en" lang="en">Continue to <b>Taichung Station</b> (台中火車站) to see the old red-brick station building</span></li>
+    <li><span class="zh">對面 <b>宮原眼科</b> 買伴手禮、吃冰淇淋</span><span class="en" lang="en">Across the street, <b>Miyahara</b> (宮原眼科) for gifts and ice cream</span></li>
+    <li><span class="zh">回程在台中火車站搭同號公車（32・51・81）回光大里站</span><span class="en" lang="en">Ride bus 32, 51 or 81 from Taichung Station back to the 光大里 (Guangdali) stop</span></li>
   </ol>
-  <p>不想走路也可以全程搭公車，到台中火車站再步行。</p>
+  <p><span class="zh">不想走路也可以全程搭公車，到台中火車站再步行。</span><span class="en" lang="en">Prefer not to walk? Take the bus to Taichung Station and explore on foot from there.</span></p>
 </div>
 
-<h2 id="market">夜市 <small>Night markets</small></h2>
+<h2 id="market"><span class="zh">夜市 <small>Night markets</small></span><span class="en" lang="en">Night markets</span></h2>
 <div class="card">
   <div class="no m">夜</div>
-  <div class="t">一中街夜市<em>Yizhong St. Night Market</em></div>
-  <div class="d">學生商圈，小吃、手搖飲、服飾小店最多，逛起來最熱鬧。</div>
-  <div class="meta">🚶 步行約 10 分鐘<span>約 11:00–22:00（週末到 23:00）</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E5%A4%9C%E5%B8%82&query_place_id=ChIJeZhxjmg9aTQRu4ClJlnbzHk">Google 導航</a>
+  <div class="t"><span class="zh">一中街夜市<em>Yizhong St. Night Market</em></span><span class="en" lang="en">Yizhong Street Night Market<em>一中街夜市</em></span></div>
+  <div class="d"><span class="zh">學生商圈，小吃、手搖飲、服飾小店最多，逛起來最熱鬧。</span><span class="en" lang="en">A student district (the Yizhong Shopping District) packed with snack stalls, bubble tea and small clothing shops. The liveliest place to wander.</span></div>
+  <div class="meta"><span class="zh">🚶 步行約 10 分鐘<span>約 11:00–22:00（週末到 23:00）</span></span><span class="en" lang="en">🚶 About 10 min on foot<span>About 11:00–22:00 (until 23:00 on weekends)</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E4%B8%AD%E8%A1%97%E5%A4%9C%E5%B8%82&query_place_id=ChIJeZhxjmg9aTQRu4ClJlnbzHk"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no m2">夜</div>
-  <div class="t">中華路夜市<em>Zhonghua Rd. Night Market</em></div>
-  <div class="d">台中老牌夜市，攤位沿街排開，在地人吃宵夜的地方。</div>
-  <div class="meta">🚶 步行約 12 分鐘<span>約 16:00–凌晨 04:00</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E8%B7%AF%E5%A4%9C%E5%B8%82&query_place_id=ChIJS1nm4G09aTQR8LC1Zyr9gdQ">Google 導航</a>
+  <div class="t"><span class="zh">中華路夜市<em>Zhonghua Rd. Night Market</em></span><span class="en" lang="en">Zhonghua Road Night Market<em>中華路夜市</em></span></div>
+  <div class="d"><span class="zh">台中老牌夜市，攤位沿街排開，在地人吃宵夜的地方。</span><span class="en" lang="en">One of Taichung&rsquo;s oldest night markets, with stalls lined along the street. This is where locals go for a late bite.</span></div>
+  <div class="meta"><span class="zh">🚶 步行約 12 分鐘<span>約 16:00–凌晨 04:00</span></span><span class="en" lang="en">🚶 About 12 min on foot<span>About 16:00–04:00</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E8%B7%AF%E5%A4%9C%E5%B8%82&query_place_id=ChIJS1nm4G09aTQR8LC1Zyr9gdQ"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 
-<h2 id="sights">稍遠一點的景點 <small>A bit further</small></h2>
-<p class="lead">搭一段公車或散步 20 分鐘左右，就是台中最經典的舊城區。</p>
+<h2 id="sights"><span class="zh">稍遠一點的景點 <small>A bit further</small></span><span class="en" lang="en">A little further out</span></h2>
+<p class="lead"><span class="zh">搭一段公車或散步 20 分鐘左右，就是台中最經典的舊城區。</span><span class="en" lang="en">A short bus ride or a 20-minute walk takes you into Taichung&rsquo;s old town.</span></p>
 <div class="card">
   <div class="no s">站</div>
-  <div class="t">台中火車站<em>Taichung Station</em></div>
-  <div class="d">新站與日治時期的紅磚舊站並排，旁邊就是宮原眼科、第四信用合作社，是舊城散步的起點。</div>
-  <div class="meta">🚌 光大里站搭 32・51・81 直達<span>🚶 步行約 25 分鐘</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E7%81%AB%E8%BB%8A%E7%AB%99&query_place_id=ChIJPz37OBQ9aTQRtgYZL9DrtLc">Google 導航</a>
+  <div class="t"><span class="zh">台中火車站<em>Taichung Station</em></span><span class="en" lang="en">Taichung Station<em>台中火車站</em></span></div>
+  <div class="d"><span class="zh">新站與日治時期的紅磚舊站並排，旁邊就是宮原眼科、第四信用合作社，是舊城散步的起點。</span><span class="en" lang="en">The new station stands beside the red-brick original from the Japanese era. Miyahara and the Fourth Credit Union building are right next to it, making this the natural starting point for an old-town walk.</span></div>
+  <div class="meta"><span class="zh">🚌 光大里站搭 32・51・81 直達<span>🚶 步行約 25 分鐘</span></span><span class="en" lang="en">🚌 Bus 32, 51 or 81 from the 光大里 stop, no transfer<span>🚶 About 25 min on foot</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E7%81%AB%E8%BB%8A%E7%AB%99&query_place_id=ChIJPz37OBQ9aTQRtgYZL9DrtLc"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no s">冰</div>
-  <div class="t">宮原眼科<em>Miyahara</em></div>
-  <div class="d">日治時期眼科診所改建的伴手禮店，像圖書館一樣的木櫃很好拍，冰淇淋口味多到難選。</div>
-  <div class="meta"><span>10:00–21:00</span><span class="tag ok">每天營業</span><span>🚌 搭到台中火車站，步行約 3 分鐘</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%8E%9F%E7%9C%BC%E7%A7%91&query_place_id=ChIJ-bIJXaeQbjQRBlsPVLME9EY">Google 導航</a>
+  <div class="t"><span class="zh">宮原眼科<em>Miyahara</em></span><span class="en" lang="en">Miyahara<em>宮原眼科</em></span></div>
+  <div class="d"><span class="zh">日治時期眼科診所改建的伴手禮店，像圖書館一樣的木櫃很好拍，冰淇淋口味多到難選。</span><span class="en" lang="en">A Japanese-era eye clinic turned gift shop. The library-style wooden shelves are very photogenic, and the ice cream counter has more flavours than you can choose from.</span></div>
+  <div class="meta"><span class="zh"><span>10:00–21:00</span><span class="tag ok">每天營業</span><span>🚌 搭到台中火車站，步行約 3 分鐘</span></span><span class="en" lang="en"><span>10:00–21:00</span><span class="tag ok">Open daily</span><span>🚌 Bus to Taichung Station, then about 3 min on foot</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%AE%E5%8E%9F%E7%9C%BC%E7%A7%91&query_place_id=ChIJ-bIJXaeQbjQRBlsPVLME9EY"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no s">市</div>
-  <div class="t">第二市場<em>Taichung Second Market</em></div>
-  <div class="d">日治時期留下的老市場，在地人吃早午餐的地方，滷肉飯、蘿蔔糕、豆漿都有名，下午就陸續收攤。</div>
-  <div class="meta"><span>07:30–15:30</span><span class="tag">週一公休</span><span>🚶 步行約 18 分鐘</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E7%AC%AC%E4%BA%8C%E5%B8%82%E5%A0%B4&query_place_id=ChIJFcuTyhI9aTQRVG2bVY9qD70">Google 導航</a>
+  <div class="t"><span class="zh">第二市場<em>Taichung Second Market</em></span><span class="en" lang="en">Second Market<em>第二市場</em></span></div>
+  <div class="d"><span class="zh">日治時期留下的老市場，在地人吃早午餐的地方，滷肉飯、蘿蔔糕、豆漿都有名，下午就陸續收攤。</span><span class="en" lang="en">A market dating from the Japanese era where locals come for brunch. Known for braised pork rice, radish cake and soy milk. Stalls start closing in the afternoon.</span></div>
+  <div class="meta"><span class="zh"><span>07:30–15:30</span><span class="tag">週一公休</span><span>🚶 步行約 18 分鐘</span></span><span class="en" lang="en"><span>07:30–15:30</span><span class="tag">Closed Mon</span><span>🚶 About 18 min on foot</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E7%AC%AC%E4%BA%8C%E5%B8%82%E5%A0%B4&query_place_id=ChIJFcuTyhI9aTQRVG2bVY9qD70"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no s">園</div>
-  <div class="t">台中公園・湖心亭<em>Taichung Park</em></div>
-  <div class="d">百年老公園，湖心亭是台中地標，免費入園，適合飯後散步。</div>
-  <div class="meta"><span>🚶 步行約 20 分鐘</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E6%B9%96%E5%BF%83%E4%BA%AD&query_place_id=ChIJd4ZLdms9aTQRNvhSHJDrebA">Google 導航</a>
+  <div class="t"><span class="zh">台中公園・湖心亭<em>Taichung Park</em></span><span class="en" lang="en">Taichung Park &amp; Lake Pavilion<em>台中公園・湖心亭</em></span></div>
+  <div class="d"><span class="zh">百年老公園，湖心亭是台中地標，免費入園，適合飯後散步。</span><span class="en" lang="en">A park more than a century old. Its lake pavilion is a Taichung landmark. Free entry, and a pleasant after-dinner walk.</span></div>
+  <div class="meta"><span class="zh"><span>🚶 步行約 20 分鐘</span></span><span class="en" lang="en"><span>🚶 About 20 min on foot</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E6%B9%96%E5%BF%83%E4%BA%AD&query_place_id=ChIJd4ZLdms9aTQRNvhSHJDrebA"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 
-<h2 id="food">周邊美食 <small>Food</small></h2>
+<h2 id="food"><span class="zh">周邊美食 <small>Food</small></span><span class="en" lang="en">Where to eat</span></h2>
 <div class="card">
   <div class="no">1</div>
-  <div class="t">豐聿町·居酒屋<em>Izakaya</em></div>
-  <div class="d">日式燒烤，櫃台推薦。就在飯店旁邊。</div>
-  <div class="meta"><span>18:00–24:00</span><span class="tag ok">每天營業</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E8%B1%90%E8%81%BF%E7%94%BA&query_place_id=ChIJsYiM2KE9aTQRiIPd0UW7gFE">Google 導航</a>
+  <div class="t"><span class="zh">豐聿町·居酒屋<em>Izakaya</em></span><span class="en" lang="en">Fengyuting Izakaya<em>豐聿町·居酒屋</em></span></div>
+  <div class="d"><span class="zh">日式燒烤，櫃台推薦。就在飯店旁邊。</span><span class="en" lang="en">Japanese-style grill, and our front desk&rsquo;s pick. Right beside the hotel.</span></div>
+  <div class="meta"><span class="zh"><span>18:00–24:00</span><span class="tag ok">每天營業</span></span><span class="en" lang="en"><span>18:00–24:00</span><span class="tag ok">Open daily</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E8%B1%90%E8%81%BF%E7%94%BA&query_place_id=ChIJsYiM2KE9aTQRiIPd0UW7gFE"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no">2</div>
-  <div class="t">東興市場<em>Traditional market</em></div>
-  <div class="d">很多攤可買可逛，傳統早餐滿滿鄉土味。</div>
-  <div class="meta"><span>清晨 03:30–12:00</span><span class="tag">週一公休</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E8%88%88%E5%B8%82%E5%A0%B4&query_place_id=ChIJm7ye-289aTQRGfxo1Y_okng">Google 導航</a>
+  <div class="t"><span class="zh">東興市場<em>Traditional market</em></span><span class="en" lang="en">Dongxing Market<em>東興市場 · traditional market</em></span></div>
+  <div class="d"><span class="zh">很多攤可買可逛，傳統早餐滿滿鄉土味。</span><span class="en" lang="en">Plenty of stalls to browse and buy from, and a proper local breakfast.</span></div>
+  <div class="meta"><span class="zh"><span>清晨 03:30–12:00</span><span class="tag">週一公休</span></span><span class="en" lang="en"><span>03:30–12:00</span><span class="tag">Closed Mon</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E8%88%88%E5%B8%82%E5%A0%B4&query_place_id=ChIJm7ye-289aTQRGfxo1Y_okng"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no">3</div>
-  <div class="t">阿源麻油雞<em>Sesame-oil chicken</em></div>
-  <div class="d">極出名的老店，一定排隊。</div>
-  <div class="meta"><span>16:00–22:00</span><span class="tag">週一公休</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%BA%90%E9%BA%BB%E6%B2%B9%E9%9B%9E&query_place_id=ChIJaafa_G89aTQRYJnrfxZxXY4">Google 導航</a>
+  <div class="t"><span class="zh">阿源麻油雞<em>Sesame-oil chicken</em></span><span class="en" lang="en">A-Yuan Sesame Oil Chicken<em>阿源麻油雞</em></span></div>
+  <div class="d"><span class="zh">極出名的老店，一定排隊。</span><span class="en" lang="en">A famous long-running shop. Expect a queue.</span></div>
+  <div class="meta"><span class="zh"><span>16:00–22:00</span><span class="tag">週一公休</span></span><span class="en" lang="en"><span>16:00–22:00</span><span class="tag">Closed Mon</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%BA%90%E9%BA%BB%E6%B2%B9%E9%9B%9E&query_place_id=ChIJaafa_G89aTQRYJnrfxZxXY4"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no">4</div>
-  <div class="t">佐原拉麵<em>Ramen</em></div>
-  <div class="d">大片叉燒、濃厚豚骨湯頭，高評價。</div>
-  <div class="meta"><span>11:00–14:00、17:00–21:00</span><span class="tag">週三公休</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%BD%90%E5%8E%9F%E6%8B%89%E9%BA%B5&query_place_id=ChIJYRP35KwQaTQRprF3j5boehw">Google 導航</a>
+  <div class="t"><span class="zh">佐原拉麵<em>Ramen</em></span><span class="en" lang="en">Sawara Ramen<em>佐原拉麵</em></span></div>
+  <div class="d"><span class="zh">大片叉燒、濃厚豚骨湯頭，高評價。</span><span class="en" lang="en">Thick slices of chashu in a rich pork-bone broth. Highly rated.</span></div>
+  <div class="meta"><span class="zh"><span>11:00–14:00、17:00–21:00</span><span class="tag">週三公休</span></span><span class="en" lang="en"><span>11:00–14:00, 17:00–21:00</span><span class="tag">Closed Wed</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%BD%90%E5%8E%9F%E6%8B%89%E9%BA%B5&query_place_id=ChIJYRP35KwQaTQRprF3j5boehw"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no">5</div>
-  <div class="t">平祿壽司 五權店<em>Conveyor sushi</em></div>
-  <div class="d">超人氣壽司，餐期需排隊。</div>
-  <div class="meta"><span>11:00–20:30</span><span class="tag ok">每天營業</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E7%A5%BF%E5%A3%BD%E5%8F%B8&query_place_id=ChIJw6UjXhU9aTQRwx2eDjFe6ak">Google 導航</a>
+  <div class="t"><span class="zh">平祿壽司 五權店<em>Conveyor sushi</em></span><span class="en" lang="en">Heiroku Sushi, Wuquan branch<em>平祿壽司 五權店 · conveyor-belt sushi</em></span></div>
+  <div class="d"><span class="zh">超人氣壽司，餐期需排隊。</span><span class="en" lang="en">Very popular sushi. Expect to wait at mealtimes.</span></div>
+  <div class="meta"><span class="zh"><span>11:00–20:30</span><span class="tag ok">每天營業</span></span><span class="en" lang="en"><span>11:00–20:30</span><span class="tag ok">Open daily</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%B9%B3%E7%A5%BF%E5%A3%BD%E5%8F%B8&query_place_id=ChIJw6UjXhU9aTQRwx2eDjFe6ak"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no">6</div>
-  <div class="t">屋馬燒肉 中友店<em>Yakiniku</em></div>
-  <div class="d">台中必吃燒肉店，建議先訂位。</div>
-  <div class="meta"><span>11:00–24:00</span><span class="tag ok">每天營業</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%B1%8B%E9%A6%AC%E7%87%92%E8%82%89&query_place_id=ChIJVeWRJR09aTQRsiyC2se04wY">Google 導航</a>
+  <div class="t"><span class="zh">屋馬燒肉 中友店<em>Yakiniku</em></span><span class="en" lang="en">Umai Yakiniku, Chungyo branch<em>屋馬燒肉 中友店 · Japanese BBQ</em></span></div>
+  <div class="d"><span class="zh">台中必吃燒肉店，建議先訂位。</span><span class="en" lang="en">Taichung&rsquo;s must-try yakiniku. Reservations recommended.</span></div>
+  <div class="meta"><span class="zh"><span>11:00–24:00</span><span class="tag ok">每天營業</span></span><span class="en" lang="en"><span>11:00–24:00</span><span class="tag ok">Open daily</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E5%B1%8B%E9%A6%AC%E7%87%92%E8%82%89&query_place_id=ChIJVeWRJR09aTQRsiyC2se04wY"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no">7</div>
-  <div class="t">KFC 肯德基<em>Fast food</em></div>
-  <div class="d">全台都一樣。</div>
-  <div class="meta"><span>08:00–24:00</span><span class="tag ok">每天營業</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=KFC&query_place_id=ChIJvUhMz3E9aTQRPBpT4UPb7Rk">Google 導航</a>
+  <div class="t"><span class="zh">KFC 肯德基<em>Fast food</em></span><span class="en" lang="en">KFC<em>肯德基 · fast food</em></span></div>
+  <div class="d"><span class="zh">全台都一樣。</span><span class="en" lang="en">The same as everywhere else in Taiwan.</span></div>
+  <div class="meta"><span class="zh"><span>08:00–24:00</span><span class="tag ok">每天營業</span></span><span class="en" lang="en"><span>08:00–24:00</span><span class="tag ok">Open daily</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=KFC&query_place_id=ChIJvUhMz3E9aTQRPBpT4UPb7Rk"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 
-<h2 id="shop">購物・便利 <small>Shopping</small></h2>
+<h2 id="shop"><span class="zh">購物・便利 <small>Shopping</small></span><span class="en" lang="en">Shopping &amp; essentials</span></h2>
 <div class="card">
   <div class="no s">購</div>
-  <div class="t">中友百貨<em>Chungyo Dept. Store</em></div>
-  <div class="d">一中商圈旁的大型百貨，地下美食街選擇多。</div>
-  <div class="meta"><span>11:00–21:30（週五、六到 22:00）</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8&query_place_id=ChIJ_T5sImY9aTQRLwiCTG41h64">Google 導航</a>
+  <div class="t"><span class="zh">中友百貨<em>Chungyo Dept. Store</em></span><span class="en" lang="en">Chungyo Department Store<em>中友百貨</em></span></div>
+  <div class="d"><span class="zh">一中商圈旁的大型百貨，地下美食街選擇多。</span><span class="en" lang="en">A large department store beside the Yizhong shopping area, with a big basement food court.</span></div>
+  <div class="meta"><span class="zh"><span>11:00–21:30（週五、六到 22:00）</span></span><span class="en" lang="en"><span>11:00–21:30 (until 22:00 Fri &amp; Sat)</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%8F%8B%E7%99%BE%E8%B2%A8&query_place_id=ChIJ_T5sImY9aTQRLwiCTG41h64"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no s">24</div>
-  <div class="t">OK mart・7-11<em>Convenience stores</em></div>
-  <div class="d">OK mart 就在飯店隔壁；7-11 在五權路與太平路口。</div>
-  <div class="meta"><span class="tag ok">24 小時</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=OK%20mart&query_place_id=ChIJUwQ4xmw9aTQRMD351fOtQHg">OK mart 導航</a>
+  <div class="t"><span class="zh">OK mart・7-11<em>Convenience stores</em></span><span class="en" lang="en">OK mart &amp; 7-11<em>convenience stores</em></span></div>
+  <div class="d"><span class="zh">OK mart 就在飯店隔壁；7-11 在五權路與太平路口。</span><span class="en" lang="en">OK mart is right next door. 7-11 is at the corner of Wuquan Road (五權路) and Taiping Road (太平路).</span></div>
+  <div class="meta"><span class="zh"><span class="tag ok">24 小時</span></span><span class="en" lang="en"><span class="tag ok">24 hours</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=OK%20mart&query_place_id=ChIJUwQ4xmw9aTQRMD351fOtQHg"><span class="zh">OK mart 導航</span><span class="en" lang="en">OK mart in Google Maps</span></a>
 </div>
 
-<h2 id="fun">娛樂放鬆 <small>Relax &amp; fun</small></h2>
+<h2 id="fun"><span class="zh">娛樂放鬆 <small>Relax &amp; fun</small></span><span class="en" lang="en">Relax &amp; have fun</span></h2>
 <div class="card">
   <div class="no s" style="background:#00897b">足</div>
-  <div class="t">湯村足體養生會館<em>Foot &amp; body massage</em></div>
-  <div class="d">逛完夜市走累了，回飯店前按一下腳。就在公園路上。</div>
-  <div class="meta"><span class="tag ok">24 小時</span><span>🚶 步行約 3 分鐘</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%9D%91%E9%BA%97%E7%B7%BB%E8%B6%B3%E9%AB%94%E9%A4%8A%E7%94%9F%E6%9C%83%E9%A4%A8&query_place_id=ChIJw0aPWwl2bjQRjAt4txVCtdM">Google 導航</a>
+  <div class="t"><span class="zh">湯村足體養生會館<em>Foot &amp; body massage</em></span><span class="en" lang="en">Tangcun Foot &amp; Body Massage<em>湯村足體養生會館</em></span></div>
+  <div class="d"><span class="zh">逛完夜市走累了，回飯店前按一下腳。就在公園路上。</span><span class="en" lang="en">Tired feet after the night market? Stop for a foot massage on the way back. It&rsquo;s on Gongyuan Road (公園路).</span></div>
+  <div class="meta"><span class="zh"><span class="tag ok">24 小時</span><span>🚶 步行約 3 分鐘</span></span><span class="en" lang="en"><span class="tag ok">24 hours</span><span>🚶 About 3 min on foot</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E6%9D%91%E9%BA%97%E7%B7%BB%E8%B6%B3%E9%AB%94%E9%A4%8A%E7%94%9F%E6%9C%83%E9%A4%A8&query_place_id=ChIJw0aPWwl2bjQRjAt4txVCtdM"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no s" style="background:#00897b">唱</div>
-  <div class="t">超級巨星自助式 KTV 臺中公園店<em>Karaoke</em></div>
-  <div class="d">半夜還想續攤也有地方去。</div>
-  <div class="meta"><span class="tag ok">24 小時</span><span>🚶 步行約 5 分鐘</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E8%B6%85%E7%B4%9A%E5%B7%A8%E6%98%9FKTV&query_place_id=ChIJ77VlJ249aTQRj5WmdK6Tx6w">Google 導航</a>
+  <div class="t"><span class="zh">超級巨星自助式 KTV 臺中公園店<em>Karaoke</em></span><span class="en" lang="en">Superstar Self-Service KTV, Taichung Park branch<em>超級巨星自助式 KTV 臺中公園店 · karaoke</em></span></div>
+  <div class="d"><span class="zh">半夜還想續攤也有地方去。</span><span class="en" lang="en">Somewhere to keep the night going after midnight.</span></div>
+  <div class="meta"><span class="zh"><span class="tag ok">24 小時</span><span>🚶 步行約 5 分鐘</span></span><span class="en" lang="en"><span class="tag ok">24 hours</span><span>🚶 About 5 min on foot</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E8%B6%85%E7%B4%9A%E5%B7%A8%E6%98%9FKTV&query_place_id=ChIJ77VlJ249aTQRj5WmdK6Tx6w"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 
-<h2 id="park">停車資訊 <small>Parking</small></h2>
-<p class="lead">步行 10 分鐘內就有 5 個停車場，連假也好停。</p>
+<h2 id="park"><span class="zh">停車資訊 <small>Parking</small></span><span class="en" lang="en">Parking</span></h2>
+<p class="lead"><span class="zh">步行 10 分鐘內就有 5 個停車場，連假也好停。</span><span class="en" lang="en">Five car parks within a 10-minute walk, so parking is easy even on long weekends.</span></p>
 <div class="card">
   <div class="no p">P</div>
-  <div class="t">中華停車場</div>
-  <div class="d">20 元/時，連假容易有位。入口在柳川東路。</div>
-  <div class="meta"><span>24 小時</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E5%81%9C%E8%BB%8A%E5%A0%B4&query_place_id=ChIJJbkJ-209aTQRFeuCpbJWRn0">Google 導航</a>
+  <div class="t"><span class="zh">中華停車場</span><span class="en" lang="en">Zhonghua Car Park<em>中華停車場</em></span></div>
+  <div class="d"><span class="zh">20 元/時，連假容易有位。入口在柳川東路。</span><span class="en" lang="en">NT$20 per hour. Usually has spaces even on long weekends. Entrance on Liuchuan East Road (柳川東路).</span></div>
+  <div class="meta"><span class="zh"><span>24 小時</span></span><span class="en" lang="en"><span>24 hours</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E5%81%9C%E8%BB%8A%E5%A0%B4&query_place_id=ChIJJbkJ-209aTQRFeuCpbJWRn0"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no p">P</div>
-  <div class="t">五權路立體停車場</div>
-  <div class="d">40 元/時，連假容易有位。中國醫藥大學附設醫院旁。</div>
-  <div class="meta"><span>24 小時</span></div>
-  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E6%AC%8A%E7%AB%8B%E9%AB%94%E5%81%9C%E8%BB%8A%E5%A0%B4&query_place_id=ChIJX5AwYGY9aTQR7wytKBJu8Nc">Google 導航</a>
+  <div class="t"><span class="zh">五權路立體停車場</span><span class="en" lang="en">Wuquan Road Multi-Storey Car Park<em>五權路立體停車場</em></span></div>
+  <div class="d"><span class="zh">40 元/時，連假容易有位。中國醫藥大學附設醫院旁。</span><span class="en" lang="en">NT$40 per hour. Usually has spaces even on long weekends. Next to China Medical University Hospital (中國醫藥大學附設醫院).</span></div>
+  <div class="meta"><span class="zh"><span>24 小時</span></span><span class="en" lang="en"><span>24 hours</span></span></div>
+  <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E6%AC%8A%E7%AB%8B%E9%AB%94%E5%81%9C%E8%BB%8A%E5%A0%B4&query_place_id=ChIJX5AwYGY9aTQR7wytKBJu8Nc"><span class="zh">Google 導航</span><span class="en" lang="en">Open in Google Maps</span></a>
 </div>
 <div class="card">
   <div class="no p">P</div>
-  <div class="t">柳川東/西路邊停車格</div>
-  <div class="d">飯店旁柳川兩側路邊停車格，20:00～08:00 不收費。</div>
+  <div class="t"><span class="zh">柳川東/西路邊停車格</span><span class="en" lang="en">Street parking on Liuchuan East / West Road<em>柳川東/西路邊停車格</em></span></div>
+  <div class="d"><span class="zh">飯店旁柳川兩側路邊停車格，20:00～08:00 不收費。</span><span class="en" lang="en">Marked roadside spaces on both sides of the Liuchuan canal beside the hotel. Free from 20:00 to 08:00.</span></div>
 </div>
 
-<h2 id="bus">交通 <small>Getting around</small></h2>
-<p class="lead">飯店旁「光大里」站搭車即可直達。Direct buses from the 光大里 stop next to the hotel.</p>
+<h2 id="bus"><span class="zh">交通 <small>Getting around</small></span><span class="en" lang="en">Getting around</span></h2>
+<p class="lead"><span class="zh">飯店旁「光大里」站搭車即可直達。Direct buses from the 光大里 stop next to the hotel.</span><span class="en" lang="en">Direct buses, no transfers, from the 光大里 (Guangdali) stop beside the hotel.</span></p>
 <table>
-  <tr><td>台中火車站<small>Taichung Station</small></td><td class="r">32・51・81</td></tr>
-  <tr><td>高鐵台中站<small>THSR Taichung</small></td><td class="r">56</td></tr>
-  <tr><td>逢甲夜市・新光三越・大遠百・秋紅谷<small>Fengjia Night Market / Shin Kong Mitsukoshi</small></td><td class="r">5</td></tr>
-  <tr><td>國立台灣美術館<small>Natl. Taiwan Museum of Fine Arts</small></td><td class="r">56</td></tr>
-  <tr><td>科博館<small>Natl. Museum of Natural Science</small></td><td class="r">70</td></tr>
-  <tr><td>台中國際機場<small>Taichung Airport</small></td><td class="r">9</td></tr>
+  <tr><td><span class="zh">台中火車站<small>Taichung Station</small></span><span class="en" lang="en">Taichung Station<small>台中火車站</small></span></td><td class="r">32・51・81</td></tr>
+  <tr><td><span class="zh">高鐵台中站<small>THSR Taichung</small></span><span class="en" lang="en">THSR Taichung Station<small>高鐵台中站</small></span></td><td class="r">56</td></tr>
+  <tr><td><span class="zh">逢甲夜市・新光三越・大遠百・秋紅谷<small>Fengjia Night Market / Shin Kong Mitsukoshi</small></span><span class="en" lang="en">Fengchia Night Market · Shin Kong Mitsukoshi · Top City · Maple Garden<small>逢甲夜市・新光三越・大遠百・秋紅谷</small></span></td><td class="r">5</td></tr>
+  <tr><td><span class="zh">國立台灣美術館<small>Natl. Taiwan Museum of Fine Arts</small></span><span class="en" lang="en">National Taiwan Museum of Fine Arts<small>國立台灣美術館</small></span></td><td class="r">56</td></tr>
+  <tr><td><span class="zh">科博館<small>Natl. Museum of Natural Science</small></span><span class="en" lang="en">National Museum of Natural Science<small>科博館</small></span></td><td class="r">70</td></tr>
+  <tr><td><span class="zh">台中國際機場<small>Taichung Airport</small></span><span class="en" lang="en">Taichung International Airport<small>台中國際機場</small></span></td><td class="r">9</td></tr>
 </table>
 <div class="card" style="margin-top:14px">
   <div class="no s" style="background:#ffb300;color:#3a2a00">🚲</div>
-  <div class="t">YouBike 公共自行車</div>
-  <div class="d">飯店附近公園路、英士公園都有站，騎到一中街、台中公園、第二市場都很方便。台中市註冊會員前 30 分鐘免費（以 YouBike 官方公告為準）。</div>
+  <div class="t"><span class="zh">YouBike 公共自行車</span><span class="en" lang="en">YouBike public bikes<em>YouBike 公共自行車</em></span></div>
+  <div class="d"><span class="zh">飯店附近公園路、英士公園都有站，騎到一中街、台中公園、第二市場都很方便。台中市註冊會員前 30 分鐘免費（以 YouBike 官方公告為準）。</span><span class="en" lang="en">There are docking stations near the hotel on Gongyuan Road (公園路) and at Yingshi Park (英士公園). It&rsquo;s an easy ride to Yizhong Street, Taichung Park or the Second Market. Members registered in Taichung City ride free for the first 30 minutes (check YouBike&rsquo;s official notices for current terms).</span></div>
 </div>
 <div class="card">
   <div class="no s" style="background:#ffd43b;color:#3a2a00">🚕</div>
-  <div class="t">叫計程車 Taxi</div>
-  <div class="d">需要搭計程車，請告訴櫃台，我們幫您叫車。Ask the front desk and we'll call a taxi for you.</div>
+  <div class="t"><span class="zh">叫計程車 Taxi</span><span class="en" lang="en">Taxi</span></div>
+  <div class="d"><span class="zh">需要搭計程車，請告訴櫃台，我們幫您叫車。Ask the front desk and we'll call a taxi for you.</span><span class="en" lang="en">Need a taxi? Tell the front desk and we&rsquo;ll call one for you.</span></div>
 </div>
-<p class="lead" style="margin-top:8px">即時到站請查 <a href="https://citybus.taichung.gov.tw/">台中市公車動態</a>。</p>
+<p class="lead" style="margin-top:8px"><span class="zh">即時到站請查 <a href="https://citybus.taichung.gov.tw/">台中市公車動態</a>。</span><span class="en" lang="en">For live arrival times, see <a href="https://citybus.taichung.gov.tw/">Taichung City Bus (台中市公車動態)</a>.</span></p>
 
 </main>
-<footer>營業時間依各店家公告為準，步行時間為估計值。<br>丰森飯店 Fosen Hotel · 台中市北區五權路</footer>
+<footer><span class="zh">營業時間依各店家公告為準，步行時間為估計值。<br>丰森飯店 Fosen Hotel · 台中市北區五權路</span><span class="en" lang="en">Opening hours are as posted by each business and may change. Walking times are estimates.<br>Fosen Hotel 丰森飯店 · Wuquan Road, North District, Taichung (台中市北區五權路)</span></footer>
 </body>
 </html>
