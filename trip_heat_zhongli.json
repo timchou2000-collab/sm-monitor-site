@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 08:30",
+ "generated": "2026-12-28 08:30",
  "city": "桃園",
  "source": "Trip eBooking 市場熱度（需求預測，以丰居中壢帳號查）",
  "threshold": [
@@ -19,13 +19,6 @@
   "非常高"
  ],
  "rows": [
-  {
-   "date": "2026-12-27",
-   "weekday": "日",
-   "pop": 5.83,
-   "level": 4,
-   "levelName": "高"
-  },
   {
    "date": "2026-12-28",
    "weekday": "一",
@@ -856,6 +849,13 @@
    "date": "2027-04-25",
    "weekday": "日",
    "pop": 5.72,
+   "level": 3,
+   "levelName": "高於平均"
+  },
+  {
+   "date": "2027-04-26",
+   "weekday": "一",
+   "pop": 5.55,
    "level": 3,
    "levelName": "高於平均"
   }
