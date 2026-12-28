@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 08:30",
+ "generated": "2026-12-28 08:30",
  "city": "台北",
  "source": "Trip eBooking 市場熱度（需求預測，以西門雲町旅店帳號查）",
  "threshold": [
@@ -19,13 +19,6 @@
   "非常高"
  ],
  "rows": [
-  {
-   "date": "2026-12-27",
-   "weekday": "日",
-   "pop": 6.95,
-   "level": 5,
-   "levelName": "非常高"
-  },
   {
    "date": "2026-12-28",
    "weekday": "一",
@@ -858,6 +851,13 @@
    "pop": 6.14,
    "level": 3,
    "levelName": "高於平均"
+  },
+  {
+   "date": "2027-04-26",
+   "weekday": "一",
+   "pop": 5.61,
+   "level": 2,
+   "levelName": "低於平均"
   }
  ]
 }
